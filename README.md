@@ -2,7 +2,14 @@
 
 A lightweight and effective deep learning framework for **medical image fusion**, combining **diffusion models** and **transformer-based cross-modal attention** to generate high-quality fused CT-MR images.
 
+
+
+
+**[🌐 View Live Demo – DiffTransFuse](https://prudhvisunku14.github.io/Diffusion-Transformer-Medical-Image-Fusion/DiffTransFuse_Stage2_Updated.html)**
+
+
 ---
+
 
 ## 🚀 Motivation & Real-World Impact
 
